@@ -21,3 +21,11 @@
 
 ## 技術スタック
 HTML / CSS / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/2048/
+
+## ライセンス
+
+[MIT License](LICENSE)
